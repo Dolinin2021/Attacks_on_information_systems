@@ -11,12 +11,12 @@
 
 2. Обнаруженные уязвимости (по данным Exploit-DB)
 
-1. vsftpd 2.3.4 (порт 21/tcp) — Backdoor Command Execution (CVE-2011-2523) \
+1. **vsftpd 2.3.4 (порт 21/tcp) — Backdoor Command Execution (CVE-2011-2523)** \
 	• Описание: В архив с исходным кодом данной версии был внедрён бэкдор. При отправке имени пользователя, заканчивающегося символами :), служба открывает командную оболочку с правами root на порту 6200. \
 	• Ссылка на Exploit-DB: [https://www.exploit-db.com/exploits/49757](https://www.exploit-db.com/exploits/49757)
-2. Samba 3.0.20 (порты 139/tcp, 445/tcp) — 'Username' map script' Command Execution (CVE-2007-2447)
+2. **Samba 3.0.20 (порты 139/tcp, 445/tcp) — 'Username' map script' Command Execution (CVE-2007-2447)** \
 	• Описание: Уязвимость удалённого выполнения произвольных команд (RCE) из-за отсутствия фильтрации метасимволов командной оболочки при передаче имени пользователя в скрипт username map script до этапа аутентификации. \
 	• Ссылка на Exploit-DB: [https://www.exploit-db.com/exploits/16320](https://www.exploit-db.com/exploits/16320)
-3. UnrealIRCd 3.2.8.1 (порт 6667/tcp) — Backdoor Command Execution (CVE-2010-2075) \
+3. **UnrealIRCd 3.2.8.1 (порт 6667/tcp) — Backdoor Command Execution (CVE-2010-2075)** \
 	• Описание: В дистрибутиве IRC-сервера присутствует троянский бэкдор, позволяющий удалённому злоумышленнику выполнить любую системную команду на сервере при отправке строки, начинающейся с символов AB;. \
 	• Ссылка на Exploit-DB: [https://www.exploit-db.com/exploits/16922](https://www.exploit-db.com/exploits/16922)
