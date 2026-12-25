@@ -11,7 +11,7 @@
 
 2. Обнаруженные уязвимости (по данным Exploit-DB)
 
-1. vsftpd 2.3.4 (порт 21/tcp) — Backdoor Command Execution (CVE-2011-2523)
+1. vsftpd 2.3.4 (порт 21/tcp) — Backdoor Command Execution (CVE-2011-2523) \
 	• Описание: В архив с исходным кодом данной версии был внедрён бэкдор. При отправке имени пользователя, заканчивающегося символами :), служба открывает командную оболочку с правами root на порту 6200.
 	• Ссылка на Exploit-DB: [https://www.exploit-db.com/exploits/49757](https://www.exploit-db.com/exploits/49757)
 2. Samba 3.0.20 (порты 139/tcp, 445/tcp) — 'Username' map script' Command Execution (CVE-2007-2447)
