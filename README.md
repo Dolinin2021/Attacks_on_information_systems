@@ -1,4 +1,4 @@
-# Домашнее задание по лекции "Уязвимости и атаки на информационные системы"
+<img width="1919" height="300" alt="изображение" src="https://github.com/user-attachments/assets/7fd3ae76-c91d-47b4-b39e-a8621847e06b" /># Домашнее задание по лекции "Уязвимости и атаки на информационные системы"
 ## Задание 1
 
 1. *Разрешённые (открытые) сетевые службы*
@@ -45,8 +45,17 @@
 
 Скриншот №1 — SYN-сканирование:
 
-<img width="1919" height="315" alt="изображение" src="https://github.com/user-attachments/assets/86c91c68-586b-4adf-97ef-2ea9325a1cfa" />
+<img width="1919" height="384" alt="изображение" src="https://github.com/user-attachments/assets/3686c684-777b-4e1c-bbbb-6003e9097e53" />
 
 Скриншот №2 — FIN-сканирование:
 
+<img width="1919" height="297" alt="изображение" src="https://github.com/user-attachments/assets/ac583e20-1b84-40e9-b5e2-f1b63d32979a" />
+
+Скриншот №3 — Xmas-сканирование:
+
+<img width="1919" height="336" alt="изображение" src="https://github.com/user-attachments/assets/92e8d7ba-a947-430b-9fd4-6b1eab15406f" />
+
+Скриншот №4 — UDP-сканирование:
+
+<img width="1919" height="640" alt="изображение" src="https://github.com/user-attachments/assets/91a5dea6-3959-49d8-bd2d-9f18ea0de8a6" />
 
