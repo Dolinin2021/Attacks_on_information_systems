@@ -9,8 +9,7 @@
 
 <img width="636" height="590" alt="изображение" src="https://github.com/user-attachments/assets/3dac5daf-4fa1-4ef2-ae4f-e26706bb5643" />
 
-2. Обнаруженные уязвимости (по данным Exploit-DB)
-
+2. Обнаруженные уязвимости (по данным Exploit-DB):
 	1) **vsftpd 2.3.4 (порт 21/tcp) — Backdoor Command Execution (CVE-2011-2523)** \
 		• Описание: В архив с исходным кодом данной версии был внедрён бэкдор. При отправке имени пользователя, заканчивающегося символами :), служба открывает командную оболочку с правами root на порту 6200. \
 		• Ссылка на Exploit-DB: [https://www.exploit-db.com/exploits/49757](https://www.exploit-db.com/exploits/49757)
