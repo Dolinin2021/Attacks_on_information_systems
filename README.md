@@ -43,3 +43,10 @@
 | **Xmas** (`-sX`) | TCP `[FIN, PSH, URG]` | Ничего не отвечает (игнорирует пакет согласно RFC 793). Сканер фиксирует статус `open / filtered`. | Отвечает `[RST, ACK]` согласно стандарту RFC 793. Статус `closed`. |
 | **UDP** (`-sU`) | UDP-датаграмма | Чаще всего ничего не отвечает (`open / filtered`), но если служба распознала запрос (как порт `137/udp` NBNS), возвращает ответный UDP/NBNS-пакет (`open`). | Возвращает пакет `ICMP Type 3, Code 3` (Destination unreachable — Port unreachable). Статус `closed`. |
 
+Скриншот №1 — SYN-сканирование:
+
+<img width="1919" height="315" alt="изображение" src="https://github.com/user-attachments/assets/86c91c68-586b-4adf-97ef-2ea9325a1cfa" />
+
+Скриншот №2 — FIN-сканирование:
+
+
